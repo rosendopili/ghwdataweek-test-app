@@ -1,0 +1,5 @@
+{
+  "name": "Raffle Spinner",
+  "description": "A simple and visually appealing web app to help you select a raffle winner. Paste a list of names, and watch the spinner randomly select a winner.",
+  "requestFramePermissions": []
+}
